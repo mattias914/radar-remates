@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-barlow);
+  --font-display: var(--font-display);
+  --color-ink: #090c11;
+  --color-panel: #121820;
+  --color-line: #2a3344;
+  --color-muted: #93a0b5;
+  --color-amber: #f0b429;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background:
+    radial-gradient(900px 420px at 10% -10%, rgba(240, 180, 41, 0.16), transparent 60%),
+    radial-gradient(700px 380px at 100% 0%, rgba(61, 140, 196, 0.12), transparent 55%),
+    var(--color-ink);
+  font-family: var(--font-barlow), sans-serif;
+}
+
+::selection {
+  background: #f0b429;
+  color: #1a1203;
+}
